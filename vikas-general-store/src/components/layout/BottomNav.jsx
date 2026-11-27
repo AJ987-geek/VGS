@@ -27,7 +27,11 @@ export default function BottomNav({
   let currentTab = controlledTab;
   if (!currentTab && location) {
     if (location.pathname === '/') currentTab = 'home';
-    else if (location.pathname.startsWith('/categories')) currentTab = 'categories';
+    else if (
+      location.pathname.startsWith('/categories') ||
+      location.pathname.startsWith('/category')
+    )
+      currentTab = 'categories';
     else if (location.pathname.startsWith('/cart')) currentTab = 'cart';
     else if (location.pathname.startsWith('/account')) currentTab = 'account';
     else if (location.pathname.startsWith('/design')) currentTab = 'design';
