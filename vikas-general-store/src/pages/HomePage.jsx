@@ -206,7 +206,7 @@ export default function HomePage() {
                   </div>
                   <button
                     type="button"
-                    onClick={() => setSelectedCategory('dairy-bread-eggs')}
+                    onClick={() => navigate('/categories')}
                     className="text-xs font-heading font-bold text-ink hover:text-muted flex items-center gap-0.5 tap-ripple"
                   >
                     <span>See All</span>
