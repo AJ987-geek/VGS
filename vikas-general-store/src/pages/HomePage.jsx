@@ -151,8 +151,8 @@ export default function HomePage() {
               <section className="pt-1">
                 <BannerCarousel
                   onBannerClick={(banner) => {
-                    if (banner.id === 2) setSelectedCategory('fruits-veggies');
-                    else if (banner.id === 3) setSelectedCategory('atta-rice-dal');
+                    if (banner.link) navigate(banner.link);
+                    else navigate('/categories');
                   }}
                 />
               </section>
@@ -184,8 +184,7 @@ export default function HomePage() {
                     <CategoryTile
                       key={category.id}
                       category={category}
-                      isActive={selectedCategory === category.id}
-                      onClick={() => setSelectedCategory(category.id)}
+                      onClick={() => navigate(`/category/${category.id}`)}
                     />
                   ))}
                 </div>
